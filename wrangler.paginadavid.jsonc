@@ -1,0 +1,7 @@
+{
+  // Config de wrangler para paginadavid.js (un Worker que responde con la página completa).
+  // Despliegue: npx wrangler deploy --config wrangler.paginadavid.jsonc
+  "name": "club-de-abasto",
+  "main": "paginadavid.js",
+  "compatibility_date": "2026-12-01"
+}
